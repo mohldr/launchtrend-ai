@@ -1,0 +1,6 @@
+{
+  "name": "LaunchTrend AI",
+  "description": "Scanning market trends to output complete, launch-ready businesses with AI agents, localized for Algeria and global entrepreneurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
